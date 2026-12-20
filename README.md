@@ -19,7 +19,7 @@ Shaher--TECH/
 │   └── tools.js            # سجل الأدوات البرمجية (toolsDB)
 ├── api/
 │   └── index.js            # مدخل الـ Serverless Function على Vercel لربط Express
-├── server.js               # سيرفر Express المحلي + معالجة الـ AI عبر Atria
+├── server.js               # سيرفر Express المحلي + بيانات SEO لكل أداة
 ├── vercel.json             # ملف إعدادات التوجيه والنشر على منصة Vercel
 ├── package.json            # الاعتماديات (Express, dotenv, jsdom)
 ├── .gitignore              # حظر node_modules و .env من الرفع
